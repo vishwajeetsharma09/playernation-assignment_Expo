@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "PlayerNation Match Reporter",
+    "slug": "playernation-match-reporter",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.vishwajeet.playernation",
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "146b5de3-c90c-4592-8ddf-3127d804936d"
+      }
+    }
+  }
+}
